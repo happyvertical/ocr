@@ -16,7 +16,7 @@ importers:
         version: 1.4.2
       '@happyvertical/ai':
         specifier: ^0.80.0
-        version: 0.80.0(supports-color@8.1.1)(ws@8.21.0)
+        version: 0.80.0(supports-color@8.1.1)(ws@8.23.1)
       '@happyvertical/utils':
         specifier: ^0.80.0
         version: 0.80.0
@@ -1234,6 +1234,9 @@ packages:
   '@smithy/core@3.26.0':
     resolution: {integrity: sha512-mLUktFAn+Pa2agl1J7VgtYNFWCX8/b4GMJSK1hCu4YCvtBfM6F8Os3EP4ry+DFFlXOf3wyvlgXhuUdFoy52D3g==}
     engines: {node: '>=18.0.0'}
+    deprecated: |-
+      Deprecated due to a bug in custom logger data redaction. Upgrade to the latest version. If you used a custom logger with this
+        version, review your logs and rotate any credentials or other secrets. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
 
   '@smithy/credential-provider-imds@4.4.2':
     resolution: {integrity: sha512-18UMDMyrAbDcpmL1gLUA7ww0fRTcdCrSjSJOi2Sbld+tVjwD/pW+OAwjlScFLR7vvBnhZrIPQ7kVuTf1mnJLug==}
@@ -2790,8 +2793,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3559,7 +3562,7 @@ snapshots:
       google-auth-library: 10.7.0(supports-color@8.1.1)
       p-retry: 4.6.2
       protobufjs: 7.6.4
-      ws: 8.21.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -3573,13 +3576,13 @@ snapshots:
 
   '@gutenye/ocr-models@1.4.2': {}
 
-  '@happyvertical/ai@0.80.0(supports-color@8.1.1)(ws@8.21.0)':
+  '@happyvertical/ai@0.80.0(supports-color@8.1.1)(ws@8.23.1)':
     dependencies:
       '@anthropic-ai/sdk': 0.90.0
       '@aws-sdk/client-bedrock-runtime': 3.1034.0
       '@google/genai': 1.50.1(supports-color@8.1.1)
       '@happyvertical/utils': 0.80.0
-      openai: 6.34.0(ws@8.21.0)
+      openai: 6.34.0(ws@8.23.1)
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
       - bufferutil
@@ -5068,9 +5071,9 @@ snapshots:
       global-agent: 4.1.3
       onnxruntime-common: 1.27.0
 
-  openai@6.34.0(ws@8.21.0):
+  openai@6.34.0(ws@8.23.1):
     optionalDependencies:
-      ws: 8.21.0
+      ws: 8.23.1
 
   opencollective-postinstall@2.0.3: {}
 
@@ -5578,7 +5581,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.21.0: {}
+  ws@8.23.1: {}
 
   y18n@5.0.8: {}
 
