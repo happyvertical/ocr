@@ -1,5 +1,13 @@
 # @happyvertical/ocr
 
+## 0.62.2
+
+### Patch Changes
+
+- ### Bug Fixes
+
+  - update ai and utils to 0.126 and sharp to 0.35.5 (#159) (deps)
+
 ## 0.62.1
 
 ### Patch Changes
