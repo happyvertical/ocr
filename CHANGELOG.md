@@ -1,5 +1,13 @@
 # @happyvertical/ocr
 
+## 0.62.3
+
+### Patch Changes
+
+- ### Bug Fixes
+
+  - clear open Dependabot alerts (#162) (deps)
+
 ## 0.62.2
 
 ### Patch Changes
