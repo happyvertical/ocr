@@ -384,6 +384,9 @@ export class LiteLLMProvider implements OCRProvider {
 
     this.aiClient = await getAI({
       type: 'openai', // LiteLLM is OpenAI-compatible
+      // Set explicitly: a host-wide HAVE_AI_API=responses would otherwise apply
+      // here, and that transport rejects the image parts this provider sends.
+      api: 'chat-completions',
       baseUrl: this.config.baseUrl,
       apiKey: authToken, // Use dynamic token instead of static apiKey
       defaultModel: this.config.model,

@@ -102,7 +102,7 @@ Provider name identifier
 
 > **performOCR**(`images`, `options?`): `Promise`\<[`OCRResult`](../interfaces/OCRResult.md)\>
 
-Defined in: [src/node/litellm.ts:502](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L502)
+Defined in: [src/node/litellm.ts:505](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L505)
 
 Extract visible text from one or more images using the configured vision model.
 
@@ -140,7 +140,7 @@ Text, confidence, detections, and provider metadata.
 
 > **checkDependencies**(): `Promise`\<[`DependencyCheckResult`](../interfaces/DependencyCheckResult.md)\>
 
-Defined in: [src/node/litellm.ts:703](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L703)
+Defined in: [src/node/litellm.ts:706](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L706)
 
 Check whether authentication and the underlying AI client can be initialized.
 
@@ -160,7 +160,7 @@ Dependency status with auth mode, model, and endpoint details.
 
 > **checkCapabilities**(): `Promise`\<[`OCRCapabilities`](../interfaces/OCRCapabilities.md)\>
 
-Defined in: [src/node/litellm.ts:773](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L773)
+Defined in: [src/node/litellm.ts:776](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L776)
 
 Describe the LiteLLM provider's OCR capabilities.
 
@@ -180,7 +180,7 @@ Supported formats, language coverage, and provider-specific details.
 
 > **getSupportedLanguages**(): `string`[]
 
-Defined in: [src/node/litellm.ts:795](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L795)
+Defined in: [src/node/litellm.ts:798](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L798)
 
 Get language codes that vision LLMs are expected to handle.
 
@@ -200,7 +200,7 @@ Common OCR language codes accepted as language hints.
 
 > **cleanup**(): `Promise`\<`void`\>
 
-Defined in: [src/node/litellm.ts:835](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L835)
+Defined in: [src/node/litellm.ts:838](https://github.com/happyvertical/ocr/blob/main/src/node/litellm.ts#L838)
 
 Clear cached AI clients and OAuth2 tokens.
 

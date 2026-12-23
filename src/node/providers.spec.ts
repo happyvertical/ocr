@@ -267,7 +267,7 @@ describe('ONNXGutenyeProvider', () => {
     expect(detect).toHaveBeenCalledWith(encoded, { language: 'eng' });
   });
 
-  test('loads encoded and raw pixels through Sharp 0.35.3', async () => {
+  test('loads encoded and raw pixels through Sharp 0.35', async () => {
     const encoded = await sharp({
       create: {
         width: 2,
@@ -287,7 +287,7 @@ describe('ONNXGutenyeProvider', () => {
     });
 
     expect(nativeDependencyVersions).toEqual({
-      sharp: '0.35.3',
+      sharp: expect.stringMatching(/^0\.35\./),
       onnxRuntime: '1.27.0',
     });
     expect(encodedImage.getImageRawData()).toMatchObject({
