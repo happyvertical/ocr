@@ -8,8 +8,8 @@ allowBuilds:
   sharp: false
   tesseract.js: false
 minimumReleaseAgeExclude:
-  - '@happyvertical/ai@0.80.0'
-  - '@happyvertical/utils@0.80.0'
+  - '@happyvertical/ai@0.126.0'
+  - '@happyvertical/utils@0.126.0'
   - '@biomejs/biome@2.5.4'
   - '@biomejs/cli-darwin-arm64@2.5.4'
   - '@biomejs/cli-darwin-x64@2.5.4'

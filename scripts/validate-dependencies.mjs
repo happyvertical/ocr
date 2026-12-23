@@ -7,11 +7,11 @@ const dependencies = manifest.dependencies ?? {};
 const expectedRanges = {
   '@gutenye/ocr-common': '^1.4.8',
   '@gutenye/ocr-models': '^1.4.2',
-  '@happyvertical/ai': '^0.80.0',
-  '@happyvertical/utils': '^0.80.0',
+  '@happyvertical/ai': '^0.126.0',
+  '@happyvertical/utils': '^0.126.0',
   'onnxruntime-common': '^1.27.0',
   'onnxruntime-node': '^1.27.0',
-  sharp: '^0.35.3',
+  sharp: '^0.35.5',
   'tesseract.js': '^7.0.0',
 };
 
@@ -48,13 +48,19 @@ for (const root of graph) {
 }
 
 const versions = [...new Set(sharpInstallations.map(({ version }) => version))];
+const [sharpMajor, sharpMinor, sharpPatch] = (versions[0] ?? '')
+  .split('.')
+  .map(Number);
 assert(
-  sharpInstallations.length === 1 && versions[0] === '0.35.3',
-  `expected one Sharp 0.35.3 installation, found ${JSON.stringify(sharpInstallations)}`,
+  sharpInstallations.length === 1 &&
+    sharpMajor === 0 &&
+    sharpMinor === 35 &&
+    sharpPatch >= 5,
+  `expected one Sharp ^0.35.5 installation, found ${JSON.stringify(sharpInstallations)}`,
 );
 
 console.log(
-  `Dependency graph is declaration-clean: SDK 0.80.0, Sharp ${versions[0]}, one Sharp installation.`,
+  `Dependency graph is declaration-clean: SDK 0.126.0, Sharp ${versions[0]}, one Sharp installation.`,
 );
 
 function collectSharp(nodes, output) {
