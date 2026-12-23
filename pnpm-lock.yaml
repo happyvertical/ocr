@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       '@gutenye/ocr-common':
-        specifier: ^1.4.8
+        specifier: 1.4.8
         version: 1.4.8
       '@gutenye/ocr-models':
         specifier: ^1.4.2

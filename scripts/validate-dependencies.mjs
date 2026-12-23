@@ -5,7 +5,7 @@ const manifest = JSON.parse(readFileSync(new URL('../package.json', import.meta.
 const dependencies = manifest.dependencies ?? {};
 
 const expectedRanges = {
-  '@gutenye/ocr-common': '^1.4.8',
+  '@gutenye/ocr-common': '1.4.8',
   '@gutenye/ocr-models': '^1.4.2',
   '@happyvertical/ai': '^0.126.0',
   '@happyvertical/utils': '^0.126.0',
