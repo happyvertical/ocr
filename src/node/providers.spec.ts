@@ -288,7 +288,7 @@ describe('ONNXGutenyeProvider', () => {
 
     expect(nativeDependencyVersions).toEqual({
       sharp: expect.stringMatching(/^0\.35\./),
-      onnxRuntime: '1.27.0',
+      onnxRuntime: expect.stringMatching(/^1\.31\./),
     });
     expect(encodedImage.getImageRawData()).toMatchObject({
       width: 2,
