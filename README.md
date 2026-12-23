@@ -158,6 +158,10 @@ const result = await provider.performOCR(images, {
 console.log('LLM OCR completed:', result.text);
 ```
 
+Requests always use the Chat Completions API, whatever `HAVE_AI_API` is set to for the rest of the process.
+
+`@happyvertical/ai` picks the request fields from the model name. Names in the GPT-5, GPT-6 and o-series families, and gateway aliases of the form `openai/<name>` where `<name>` is not a GPT-3, GPT-4, `chatgpt-` or `gpt-oss` model, are sent `max_completion_tokens` and no `temperature`. Everything else is sent `max_tokens` and `temperature: 0.1`. If a gateway alias points to a model that needs the second form, give it a name that does not start with `openai/`.
+
 ### Unlimited-OCR Provider (Node.js, Served GPU Model)
 
 The `unlimited-ocr` provider talks to a running [baidu/Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) server through an OpenAI-compatible chat completions endpoint. The server can be vLLM or SGLang, and the endpoint can be direct, or routed through HappyVertical Bifrost.
