@@ -37,7 +37,7 @@ try {
         packageManager,
         dependencies: {
           '@happyvertical/ocr': `file:${tarball}`,
-          vite: '8.1.4',
+          vite: '8.1.7',
         },
       },
       null,

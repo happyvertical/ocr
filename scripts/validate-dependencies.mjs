@@ -9,8 +9,8 @@ const expectedRanges = {
   '@gutenye/ocr-models': '^1.4.2',
   '@happyvertical/ai': '^0.126.0',
   '@happyvertical/utils': '^0.126.0',
-  'onnxruntime-common': '^1.27.0',
-  'onnxruntime-node': '^1.27.0',
+  'onnxruntime-common': '^1.31.1',
+  'onnxruntime-node': '^1.31.1',
   sharp: '^0.35.5',
   'tesseract.js': '^7.0.0',
 };
